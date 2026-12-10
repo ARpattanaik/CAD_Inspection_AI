@@ -1,0 +1,16 @@
+dataset_root: AI_sample_CAD
+output_root: outputs
+registration:
+  min_matches: 8
+  min_inlier_ratio: 0.18
+  max_reprojection_error: 10.0
+  feature: SIFT
+detection:
+  local_search_padding: 0.18
+  present_threshold: 0.40
+  absent_threshold: 0.16
+  min_visible_area: 80
+  anchor_present_threshold: 0.30
+  anchor_absent_threshold: 0.22
+visualization:
+  overlay_opacity: 0.42

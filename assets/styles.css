@@ -1,0 +1,6 @@
+:root { --teal:#65d4c7; }
+.stApp { background:#101c2b; color:#eef5f8; }
+[data-testid="stMetric"] { background:#1b3044; border:1px solid #42677b; border-radius:12px; padding:15px; }
+[data-testid="stMetricLabel"], [data-testid="stMetricValue"] { color:#eef5f8 !important; }
+.stButton>button, .stDownloadButton>button { background:#38b9a9; color:#071b20 !important; border:0; font-weight:700; }
+[data-testid="stSidebar"] { background:#17283a; }

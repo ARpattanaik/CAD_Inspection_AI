@@ -1,0 +1,4 @@
+# Optional: deep correspondence is intentionally not required by the deterministic baseline.
+# Install manually only when a compatible PyTorch build is wanted on the target machine.
+torch>=2.3
+torchvision>=0.18
